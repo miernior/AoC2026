@@ -3,6 +3,7 @@ map = {}
 file = open("input.txt","r")
 for line in file:
     line = line.strip()
+    line= int(line)
     if line not in map:
         map[line] = 1
     else:
